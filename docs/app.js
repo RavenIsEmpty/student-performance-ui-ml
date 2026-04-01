@@ -1,5 +1,4 @@
-const API_URL =
-  "https://student-performance-prediction-system-y5pm.onrender.com/predict";
+const API_URL = "https://student-performance-ui-ml.onrender.com/predict";
 
 const form = document.getElementById("predictForm");
 const btnReset = document.getElementById("btnReset");
