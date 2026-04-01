@@ -1,0 +1,14 @@
+# Python env / cache
+.venv/
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Notebook / OS / editor
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local UI testing folder
+frontend-simple/
